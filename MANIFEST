@@ -1,0 +1,8 @@
+Changes
+lib/Crypt/JSON/Sign.pm
+LICENSE
+Makefile.PL
+MANIFEST
+README.md
+t/00-load.t
+t/sign.t
